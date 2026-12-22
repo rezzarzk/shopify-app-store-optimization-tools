@@ -1,0 +1,215 @@
+{
+  "title": "Shopify App Store optimization (ASO) tools compared",
+  "updated": "2026-12-22",
+  "maintainer": "BestAppify (one of the tools listed)",
+  "license": "CC BY 4.0",
+  "rule": "Every cell comes from the tool's own public site on the checked date, or says it was not found there.",
+  "tools": [
+    {
+      "tool": "AppJubilee",
+      "group": "main",
+      "site": "https://www.appjubilee.io",
+      "entry_price": "$29/mo (Starter, 1 app)",
+      "free_plan": "Free listing audit without signup and a 14-day free trial; no free tier on the pricing page (its FAQ mentions a Free plan)",
+      "keyword_rank_tracking": "Yes: daily keyword rankings, unlimited keywords per app",
+      "ga4_partner_api": "GA4 and Shopify Partner connections from Growth ($99/mo)",
+      "mcp_api": "API access on Agency ($499/mo); MCP not found on site (2026-12-22)",
+      "publishes_shopify_apps": "Privacy policy names Dark Ecommerce Labs, LLC as operator; the App Store lists Dark Ecommerce Labs, LLC as developer of OrderBoss - My Orders page",
+      "named_founder": "Not named (not found on site (2026-12-22)); footer says 'Built by a Shopify app developer'",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://www.appjubilee.io/pricing",
+        "https://www.appjubilee.io/",
+        "https://www.appjubilee.io/privacy",
+        "https://apps.shopify.com/accountless-orders"
+      ],
+      "vs_page": "https://bestappify.com/vs/appjubilee?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "AppNavigator",
+      "group": "main",
+      "site": "https://appnavigator.io",
+      "entry_price": "No pricing page (/pricing returns 404); not found on site (2026-12-22)",
+      "free_plan": "App directory and ranking history are open to browse without an account",
+      "keyword_rank_tracking": "Not yet: the home page asks visitors to sign up to 'find out when we add keyword-monitoring'. Category and overall ranking history: yes",
+      "ga4_partner_api": "not found on site (2026-12-22)",
+      "mcp_api": "not found on site (2026-12-22)",
+      "publishes_shopify_apps": "Footer: '© 2026 Ablestar LLC'. Ablestar lists 4 apps on the App Store, e.g. Ablestar Bulk Product Edit",
+      "named_founder": "not found on site (2026-12-22)",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://appnavigator.io/",
+        "https://appnavigator.io/about/",
+        "https://apps.shopify.com/partners/ablestar"
+      ],
+      "vs_page": "https://bestappify.com/vs/appnavigator?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "Applora",
+      "group": "main",
+      "site": "https://applora.ai",
+      "entry_price": "$19/mo (Starter; $190/yr), 1,000 credits a month",
+      "free_plan": "Yes: $0, 50 credits a month, previews, 7 days of ranking history",
+      "keyword_rank_tracking": "Sample rankings on Free; on-demand checks on Starter (1 project, 10 keywords); daily monitoring on Pro ($49/mo, 10 projects x 10 keywords)",
+      "ga4_partner_api": "No: the site says its coverage excludes private store data, install counts and app revenue",
+      "mcp_api": "Yes: MCP and REST API on every plan, 1 credit per completed request",
+      "publishes_shopify_apps": "not found on site (2026-12-22)",
+      "named_founder": "not found on site (2026-12-22)",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://applora.ai/pricing",
+        "https://applora.ai/",
+        "https://applora.ai/about"
+      ],
+      "vs_page": "https://bestappify.com/vs/applora?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "AppStorePulse",
+      "group": "main",
+      "site": "https://www.appstorepulse.com",
+      "entry_price": "$49/mo (Starter, 3 apps)",
+      "free_plan": "Yes: 1 app, 3 keywords, 1 competitor, 14 days of history",
+      "keyword_rank_tracking": "Yes: daily ranks with volume and difficulty, 3 / 20 / 100 keywords per app by plan; public keyword pages at /keywords",
+      "ga4_partner_api": "GA4 listing analytics from Starter; Shopify Partner revenue and churn on every plan (snapshot on Free)",
+      "mcp_api": "REST API and MCP on Pro ($99/mo); docs say all MCP tools are read-only",
+      "publishes_shopify_apps": "Privacy policy mailing address is De Sousa Corporation, Pierrelaye, France; the App Store lists the same address for Wide Bundles (developer: Mat De Sousa)",
+      "named_founder": "Not named on the pages read (2026-12-22); footer says 'Built by Shopify Partners, for Shopify Partners'",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://www.appstorepulse.com/pricing",
+        "https://www.appstorepulse.com/",
+        "https://www.appstorepulse.com/docs/mcp",
+        "https://www.appstorepulse.com/keywords",
+        "https://www.appstorepulse.com/privacy",
+        "https://apps.shopify.com/widebundle"
+      ],
+      "vs_page": "https://bestappify.com/vs/appstorepulse?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "Becketto",
+      "group": "main",
+      "site": "https://becketto.com",
+      "entry_price": "No paid tier listed",
+      "free_plan": "Yes: the rank tracker is free to use; an instant refresh asks for an email",
+      "keyword_rank_tracking": "Yes: keyword rank history by locale, with snapshots compared side by side",
+      "ga4_partner_api": "not found on site (2026-12-22)",
+      "mcp_api": "not found on site (2026-12-22)",
+      "publishes_shopify_apps": "Yes: the home page says 'currently working on: affilitrak (shopify app)'; App Store developer: Affilitrak",
+      "named_founder": "Beckett Oliphant",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://becketto.com/",
+        "https://becketto.com/rank-tracker",
+        "https://apps.shopify.com/affilitrak"
+      ],
+      "vs_page": "https://bestappify.com/vs/becketto?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "BestAppify",
+      "group": "main",
+      "site": "https://bestappify.com",
+      "entry_price": "$29/mo (Growth, 5 apps, 10 competitors each)",
+      "free_plan": "Yes: 1 app, 3 competitors, 1 AI listing audit a month, 15 live rank checks a day",
+      "keyword_rank_tracking": "No crawled keyword ranks since September 2026 (Shopify's robots.txt disallows App Store search pages); keyword positions come from your own GA4 data on Growth. Daily category ranks: yes",
+      "ga4_partner_api": "GA4 listing analytics from Growth; Shopify Partner API revenue, MRR and churn analytics on Pro ($99/mo)",
+      "mcp_api": "REST API and MCP on every plan (Free: 100 requests a day, 500 MCP calls a month); the MCP can also track apps, competitors and keywords, not only read",
+      "publishes_shopify_apps": "No: BestAppify publishes no Shopify apps",
+      "named_founder": "not found on site (2026-12-22)",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://bestappify.com/pricing",
+        "https://bestappify.com/about"
+      ],
+      "vs_page": null
+    },
+    {
+      "tool": "LetsMetrix",
+      "group": "main",
+      "site": "https://letsmetrix.com",
+      "entry_price": "$19/mo (Pro, 3 apps)",
+      "free_plan": "Yes: 1 app, 3 keywords, 1 competitor, 14 days of history",
+      "keyword_rank_tracking": "Yes: daily keyword rank and change, 3 / 20 / 100 / unlimited keywords per app by plan",
+      "ga4_partner_api": "GA4 and Shopify Partner connections on every plan, Free included (1 each on Free)",
+      "mcp_api": "MCP on every plan: 30 / 500 / 2,000 calls a day (unlimited on Agency); REST API not found on site (2026-12-22)",
+      "publishes_shopify_apps": "not found on site (2026-12-22); operator shown as Let's Metrix LTD",
+      "named_founder": "not found on site (2026-12-22)",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://letsmetrix.com/pricing",
+        "https://letsmetrix.com/"
+      ],
+      "vs_page": "https://bestappify.com/vs/letsmetrix?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "Rankbase",
+      "group": "main",
+      "site": "https://rankbase.io",
+      "entry_price": "$49/mo (Growth, 5 apps)",
+      "free_plan": "14-day free trial, no card required; no free plan listed",
+      "keyword_rank_tracking": "Yes: daily keyword position reports, built from the GA4 search data Shopify sends to your property (GA4 required)",
+      "ga4_partner_api": "GA4 required (read-only OAuth); Shopify Partner API not found on site (2026-12-22)",
+      "mcp_api": "Yes: API and MCP on both plans; the MCP server is read-only",
+      "publishes_shopify_apps": "Yes: its 'Who is behind Rankbase?' section says the founder builds Shopify apps and links Craftshift's App Store page (6 apps)",
+      "named_founder": "Farid (first name only)",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://rankbase.io/",
+        "https://apps.shopify.com/partners/craftshift"
+      ],
+      "vs_page": "https://bestappify.com/vs/rankbase?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "Ranksy",
+      "group": "main",
+      "site": "https://ranksyapp.com",
+      "entry_price": "$39/mo (Starter, 3 apps; $390/yr)",
+      "free_plan": "No free plan; 7-day free trial, no card",
+      "keyword_rank_tracking": "Yes: daily, unlimited keywords, organic and sponsored positions kept apart",
+      "ga4_partner_api": "Both on every plan: GA4 through its BigQuery export, and the Shopify Partner API",
+      "mcp_api": "MCP and REST API on every plan: 5,000 / 25,000 calls a month each",
+      "publishes_shopify_apps": "Not stated (2026-12-22); the founder bio says he worked on client apps and 'listings of his own'",
+      "named_founder": "Goran Culibrk",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://ranksyapp.com/pricing",
+        "https://ranksyapp.com/",
+        "https://ranksyapp.com/about"
+      ],
+      "vs_page": "https://bestappify.com/vs/ranksy?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "SAMI",
+      "group": "main",
+      "site": "https://tracksami.com",
+      "entry_price": "$19/mo (Standard) as of 2026-11-20",
+      "free_plan": "'3 days free' as of 2026-11-20; no permanent free tier found then",
+      "keyword_rank_tracking": "Yes as of 2026-11-20: keyword and category rankings, up to 40 apps",
+      "ga4_partner_api": "Not found on site (2026-11-20)",
+      "mcp_api": "Not found on site (2026-11-20)",
+      "publishes_shopify_apps": "Not found on site (2026-11-20)",
+      "named_founder": "Not found on site (2026-11-20)",
+      "checked_on": "2026-11-20 (re-read failed on 2026-12-22: the site answered automated requests with a bot check, HTTP 429)",
+      "sources": [
+        "https://tracksami.com/"
+      ],
+      "vs_page": "https://bestappify.com/vs/sami?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    },
+    {
+      "tool": "Store Leads",
+      "group": "adjacent",
+      "site": "https://storeleads.app",
+      "entry_price": "$75/mo (Premium, 1 user)",
+      "free_plan": "not found on site (2026-12-22)",
+      "keyword_rank_tracking": "No: a store database (installed apps, install/uninstall change log), not an App Store rank tracker",
+      "ga4_partner_api": "not found on site (2026-12-22)",
+      "mcp_api": "API and MCP access from Pro ($250/mo); not included in Premium",
+      "publishes_shopify_apps": "not found on site (2026-12-22)",
+      "named_founder": "not found on site (2026-12-22)",
+      "checked_on": "2026-12-22",
+      "sources": [
+        "https://storeleads.app/"
+      ],
+      "vs_page": "https://bestappify.com/vs/storeleads?utm_source=github&utm_medium=repo&utm_campaign=aso-compare"
+    }
+  ]
+}
