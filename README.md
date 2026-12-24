@@ -39,6 +39,16 @@ Not an App Store optimization tool, but often used next to one for market and in
 
 Full head-to-head pages: [bestappify.com/compare](https://bestappify.com/compare?utm_source=github&utm_medium=repo&utm_campaign=aso-compare).
 
+## Head-to-head comparisons (written by BestAppify)
+
+These pages are written by BestAppify, one of the tools compared, so read them as one side's view. The table above is the neutral part of this repository. Besides the "vs BestAppify" links in the table, BestAppify has written head-to-head pages for tools that are not in it:
+
+- [BestAppify vs Asomify](https://bestappify.com/vs/asomify?utm_source=github&utm_medium=repo&utm_campaign=aso-compare)
+- [BestAppify vs App Store Research](https://bestappify.com/vs/appstoreresearch?utm_source=github&utm_medium=repo&utm_campaign=aso-compare) (merchant research calls)
+- [BestAppify and Fusionmetrics](https://bestappify.com/vs/fusionmetrics?utm_source=github&utm_medium=repo&utm_campaign=aso-compare) (app analytics)
+- [BestAppify vs Meridian](https://bestappify.com/vs/meridian?utm_source=github&utm_medium=repo&utm_campaign=aso-compare)
+- [BestAppify vs PartnerDock](https://bestappify.com/vs/partnerdock?utm_source=github&utm_medium=repo&utm_campaign=aso-compare) (affiliate programs)
+
 ## Corrections
 
 Found a wrong or stale cell? Open an issue or a pull request with the URL on the tool's own site that shows the current fact. Tool makers are welcome to correct their own row the same way.
